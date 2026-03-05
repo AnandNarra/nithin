@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2f4fa2;
+  --color-accent: #f5a623;
+}
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
