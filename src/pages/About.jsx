@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import doctorImg from '../assets/images/doctor.png';
+import doctorImg from '../assets/images/doctor_new.jpg';
 import SectionTitle from '../components/SectionTitle';
 
 const About = () => {
@@ -28,22 +28,22 @@ const About = () => {
             </section>
 
             {/* Doctor Profile */}
-            <section className="py-24 bg-white">
+            <section className="py-16 bg-white">
                 <div className="container mx-auto px-4">
                     <div className="flex flex-col lg:flex-row items-center gap-16">
                         <motion.div
                             initial={{ opacity: 0, x: -50 }}
                             whileInView={{ opacity: 1, x: 0 }}
-                            className="lg:w-1/2"
+                            className="lg:w-1/3 flex justify-center"
                         >
-                            <div className="rounded-3xl overflow-hidden shadow-2xl border-8 border-gray-50">
-                                <img src={doctorImg} alt="Dr. Raghupathi Jadhav" className="w-full" />
+                            <div className="rounded-3xl overflow-hidden shadow-2xl border-8 border-gray-50 max-w-[350px]">
+                                <img src={doctorImg} alt="Dr. Raghupathi Jadhav" className="w-full h-auto object-cover" />
                             </div>
                         </motion.div>
                         <motion.div
                             initial={{ opacity: 0, x: 50 }}
                             whileInView={{ opacity: 1, x: 0 }}
-                            className="lg:w-1/2"
+                            className="lg:w-2/3"
                         >
                             <h2 className="text-3xl font-extrabold text-primary mb-2">Dr. Raghupathi Jadhav</h2>
                             <p className="text-accent font-bold mb-6 text-lg">Senior Spine Consultant & Specialist</p>
@@ -65,30 +65,61 @@ const About = () => {
                 </div>
             </section>
 
-            {/* Vision & Mission */}
-            <section className="py-24 bg-gray-50">
+            {/* Vision, Mission & Values */}
+            <section className="py-16 bg-gray-50 border-y border-gray-100">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        {/* Mission */}
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            className="bg-white p-10 rounded-3xl shadow-xl"
+                            className="bg-white p-6 rounded-[2rem] shadow-lg hover:shadow-xl transition-shadow text-center flex flex-col items-center"
                         >
-                            <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary text-3xl mb-6 font-bold">V</div>
-                            <h3 className="text-2xl font-extrabold text-primary mb-4">Our Vision</h3>
-                            <p className="text-gray-600 leading-relaxed italic">
-                                "To be the globally recognized center for excellence in non-surgical spinal care, empowering individuals to live pain-free lives through innovative and personalized health solutions."
+                            <div className="w-16 h-16 bg-orange-50 rounded-full flex items-center justify-center mb-4">
+                                <svg className="w-8 h-8 text-orange-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <h3 className="text-xl font-extrabold text-primary mb-3">Our Mission</h3>
+                            <p className="text-gray-500 text-sm leading-relaxed">
+                                Our mission is to provide evidence-based, high-quality chiropractic, physiotherapy, and osteopathy care that addresses the physical, mental, and social well-being of our patients.
                             </p>
                         </motion.div>
+
+                        {/* Vision */}
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            className="bg-white p-10 rounded-3xl shadow-xl"
+                            transition={{ delay: 0.1 }}
+                            className="bg-white p-6 rounded-[2rem] shadow-lg hover:shadow-xl transition-shadow text-center flex flex-col items-center"
                         >
-                            <div className="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent text-3xl mb-6 font-bold">M</div>
-                            <h3 className="text-2xl font-extrabold text-primary mb-4">Our Mission</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Our mission is to provide evidence-based, high-quality chiropractic, physiotherapy, and osteopathy care that addresses the physical, mental, and social well-being of our patients.
+                            <div className="w-16 h-16 bg-orange-50 rounded-full flex items-center justify-center mb-4">
+                                <svg className="w-8 h-8 text-orange-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                            </div>
+                            <h3 className="text-xl font-extrabold text-primary mb-3">Our Vision</h3>
+                            <p className="text-gray-500 text-sm leading-relaxed">
+                                To be the globally recognized center for excellence in non-surgical spinal care, empowering individuals to live pain-free lives through innovative and personalized health solutions.
+                            </p>
+                        </motion.div>
+
+                        {/* Values */}
+                        <motion.div
+                            initial={{ opacity: 0, y: 30 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            transition={{ delay: 0.2 }}
+                            className="bg-white p-6 rounded-[2rem] shadow-lg hover:shadow-xl transition-shadow text-center flex flex-col items-center"
+                        >
+                            <div className="w-16 h-16 bg-orange-50 rounded-full flex items-center justify-center mb-4">
+                                <svg className="w-8 h-8 text-orange-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.539-1.118l1.519-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.382-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                                </svg>
+                            </div>
+                            <h3 className="text-xl font-extrabold text-primary mb-3">Our Values</h3>
+                            <p className="text-gray-500 text-sm leading-relaxed">
+                                Integrity, Compassion, Innovation, and Excellence are the core values that guide our every decision and action in providing the best patient care.
                             </p>
                         </motion.div>
                     </div>
@@ -96,7 +127,7 @@ const About = () => {
             </section>
 
             {/* Why Choose Us */}
-            <section className="py-24 bg-white">
+            <section className="py-16 bg-white">
                 <div className="container mx-auto px-4 text-center">
                     <SectionTitle subtitle="Differentiators" title="Why Choose SouthernSpine" />
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

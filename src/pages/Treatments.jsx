@@ -16,7 +16,7 @@ const Treatments = () => {
             </section>
 
             {/* Treatments Grid */}
-            <section className="py-24 bg-white">
+            <section className="py-16 bg-white">
                 <div className="container mx-auto px-4">
                     <SectionTitle
                         subtitle="Full Spectrum of Care"

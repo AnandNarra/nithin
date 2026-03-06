@@ -11,7 +11,7 @@ import { treatments } from '../data/treatments';
 import { blogs } from '../data/blogs';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import doctorImg from '../assets/images/doctor.png';
+import doctorImg from '../assets/images/doctor_new.jpg';
 
 const Home = () => {
     return (
@@ -24,15 +24,15 @@ const Home = () => {
             {/* About Preview Section */}
             <section className="py-16 bg-white">
                 <div className="container mx-auto px-4">
-                    <div className="flex flex-col lg:flex-row items-center gap-12">
+                    <div className="flex flex-col lg:flex-row items-center gap-16">
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.6 }}
-                            className="lg:w-1/2"
+                            className="lg:w-1/3 flex justify-center"
                         >
-                            <div className="rounded-2xl overflow-hidden shadow-sm border border-gray-100">
-                                <img src={doctorImg} alt="Dr. Raghupathi Jadhav" className="w-full h-auto" />
+                            <div className="rounded-2xl overflow-hidden shadow-sm border border-gray-100 max-w-[320px]">
+                                <img src={doctorImg} alt="Dr. Raghupathi Jadhav" className="w-full h-auto object-cover" />
                             </div>
                         </motion.div>
 
@@ -40,7 +40,7 @@ const Home = () => {
                             initial={{ opacity: 0, x: 20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.6 }}
-                            className="lg:w-1/2"
+                            className="lg:w-2/3"
                         >
                             <SectionTitle
                                 subtitle="Welcome to SouthernSpine"
@@ -74,7 +74,7 @@ const Home = () => {
             <section className="py-16 bg-white">
                 <div className="container mx-auto px-4">
                     <SectionTitle subtitle="What we treat" title="Treatments" />
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                         {treatments.map(t => (
                             <TreatmentCard key={t.id} treatment={t} />
                         ))}
